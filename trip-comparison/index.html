@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparateur de Voyage: Turquie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Comparateur de Voyage : Turquie 2026</h1>
+            <p>Comparez facilement votre budget entre Bodrum et Antalya</p>
+        </header>
+
+        <div class="layout-grid">
+            <!-- LEFT COLUMN: Common Costs (Flights & Istanbul) -->
+            <div class="sidebar">
+                <div class="card-container">
+                    <h2 class="section-title">🌍 Base Commune</h2>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <h3 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem;">Vols (Fixes)</h3>
+                        <div class="fixed-cost-item" style="flex-direction: column; align-items: flex-start;">
+                            <div style="display: flex; justify-content: space-between; width: 100%; margin-bottom: 0.5rem;">
+                                <strong>✈️ Vol International A/R</strong>
+                                <span class="price-tag">3 706 MAD</span>
+                            </div>
+                            <div class="flight-details" style="font-size: 0.85rem; color: var(--text-muted); background: var(--gray-light); padding: 0.5rem; border-radius: 6px; width: 100%; line-height: 1.4;">
+                                <div><strong>Aller (17 Août) :</strong> 06:30 CMN ➔ 20:30 IST <br><span style="font-size: 0.75rem;">(Escale AMM : 4h10m)</span></div>
+                                <div style="margin-top: 0.3rem;"><strong>Retour (26 Août) :</strong> 21:30 IST ➔ 05:20 CMN <br><span style="font-size: 0.75rem;">(Escale AMM : 1h35m)</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem;">Istanbul (2 Nuits)</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">1 nuit à l'arrivée, 1 nuit au retour. Petit-déjeuner inclus.</p>
+                        
+                        <label class="hotel-option">
+                            <input type="radio" name="istanbul-hotel" value="450" checked>
+                            <img src="images/seyithan.png" alt="Seyithan Palace" class="hotel-img">
+                            <div class="hotel-info">
+                                <h4>Seyithan Palace Spa Hotel</h4>
+                                <div class="rating">🏨 Spa Hotel</div>
+                                <div class="price">Prix estimé : ~450 MAD / nuit</div>
+                                <span class="link" style="color: #ff6b6b; font-weight: bold;">📍 À ~18 km du centre historique (Sefaköy)</span><br>
+                                <a href="https://www.booking.com/hotel/tr/seyithan-palace.fr.html" target="_blank" class="external-link" style="font-size:0.85rem; margin-top:0.3rem; display:inline-block;">Voir sur Booking ↗</a>
+                            </div>
+                        </label>
+
+                        <label class="hotel-option">
+                            <input type="radio" name="istanbul-hotel" value="400">
+                            <img src="https://picsum.photos/seed/lavin/500/300" alt="Lavin Hotel" class="hotel-img">
+                            <div class="hotel-info">
+                                <h4>Lavin Hotel & Suites</h4>
+                                <div class="rating">🏨 Hôtel Central</div>
+                                <div class="price">Prix estimé : ~400 MAD / nuit</div>
+                                <span class="link" style="color: #4ECDC4; font-weight: bold;">📍 À ~2 km du centre historique (Fatih)</span><br>
+                                <a href="https://www.booking.com/hotel/tr/lavin.fr.html" target="_blank" class="external-link" style="font-size:0.85rem; margin-top:0.3rem; display:inline-block;">Voir sur Booking ↗</a>
+                            </div>
+                        </label>
+
+                        <label class="hotel-option">
+                            <input type="radio" name="istanbul-hotel" value="410">
+                            <img src="https://picsum.photos/seed/gkry/500/300" alt="Gkry Hotel" class="hotel-img">
+                            <div class="hotel-info">
+                                <h4>GKRY Hotels (Prens Hotel)</h4>
+                                <div class="rating">🏨 Hôtel Central</div>
+                                <div class="price">Prix estimé : ~410 MAD / nuit</div>
+                                <span class="link" style="color: #4ECDC4; font-weight: bold;">📍 À ~2 km du centre historique (Fatih)</span><br>
+                                <a href="https://www.booking.com/hotel/tr/gkry-hotels-istanbul.fr.html" target="_blank" class="external-link" style="font-size:0.85rem; margin-top:0.3rem; display:inline-block;">Voir sur Booking ↗</a>
+                            </div>
+                        </label>
+
+                        <label class="hotel-option">
+                            <input type="radio" name="istanbul-hotel" value="390">
+                            <img src="https://picsum.photos/seed/redrose/500/300" alt="Red Rose Hotel" class="hotel-img">
+                            <div class="hotel-info">
+                                <h4>Red Rose Hotel</h4>
+                                <div class="rating">🏨 Hôtel Central</div>
+                                <div class="price">Prix estimé : ~390 MAD / nuit</div>
+                                <span class="link" style="color: #4ECDC4; font-weight: bold;">📍 Très central, Kumkapı (Fatih)</span><br>
+                                <a href="https://www.booking.com/hotel/tr/red-rose-fatih.fr.html" target="_blank" class="external-link" style="font-size:0.85rem; margin-top:0.3rem; display:inline-block;">Voir sur Booking ↗</a>
+                            </div>
+                        </label>
+
+                        <label class="hotel-option">
+                            <input type="radio" name="istanbul-hotel" value="385">
+                            <img src="https://picsum.photos/seed/ozvilla/500/300" alt="Oz Villa Hotel" class="hotel-img">
+                            <div class="hotel-info">
+                                <h4>Hotel Oz Villa</h4>
+                                <div class="rating">🏨 Hôtel Central</div>
+                                <div class="price">Prix estimé : ~385 MAD / nuit</div>
+                                <span class="link" style="color: #4ECDC4; font-weight: bold;">📍 À ~2.3 km du centre (Sultanahmet)</span><br>
+                                <a href="https://www.booking.com/hotel/tr/oz-villa.fr.html" target="_blank" class="external-link" style="font-size:0.85rem; margin-top:0.3rem; display:inline-block;">Voir sur Booking ↗</a>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <h3 class="section-title">Activités (Istanbul - 2 Jours)</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">À faire lors de votre nuit d'arrivée et nuit de départ.</p>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="istanbul-activity" value="110"> Croisière guidée au Bosphore (1 à 3h) <span class="price-tag">+110 MAD</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="istanbul-activity" value="330"> Dîner-croisière Bosphore + spectacle VIP <span class="price-tag">+330 MAD</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="istanbul-activity" value="220"> Atelier de fabrication de parfum <span class="price-tag">+220 MAD</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="istanbul-activity" value="35"> Visite guidée & chasse au trésor autonome <span class="price-tag">+35 MAD</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <h3 class="section-title">🍽️ Budget Repas (2 repas / jour)</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Estimation par jour pour 2 personnes (Istanbul et destination balnéaire).</p>
+                        <select id="food-budget" style="width: 100%; padding: 0.8rem; border: 1px solid var(--border); border-radius: 8px; font-family: inherit; font-size: 0.9rem;">
+                            <option value="300">Économique (~300 MAD / jour pour 2)</option>
+                            <option value="600" selected>Moyen (~600 MAD / jour pour 2)</option>
+                            <option value="1000">Confort (~1000 MAD / jour pour 2)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Main Destination Tabs & Summary -->
+            <div class="main-content">
+                <div class="card-container">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="bodrum">🏖️ Bodrum</button>
+                        <button class="tab-btn" data-tab="antalya">🏛️ Antalya</button>
+                    </div>
+
+                    <!-- BODRUM TAB -->
+                    <div class="tab-content active" id="bodrum">
+                        <h3 class="section-title" style="margin-top: 0;">🛫 Vol Interne (Istanbul ↔ Bodrum)</h3>
+                        <div class="card-container" style="padding: 1rem; margin-bottom: 1.5rem;">
+                            <div style="display: flex; justify-content: space-between; width: 100%; margin-bottom: 0.5rem;">
+                                <strong>Vol A/R Direct</strong>
+                                <span class="price-tag">862 MAD</span>
+                            </div>
+                            <div class="flight-details" style="font-size: 0.85rem; color: var(--text-muted); background: var(--gray-light); padding: 0.5rem; border-radius: 6px; line-height: 1.4;">
+                                <div><strong>Aller (18 Août) :</strong> 01:35 SAW ➔ 02:50 BJV <br><span style="font-size: 0.75rem;">(Pegasus)</span></div>
+                                <div style="margin-top: 0.3rem;"><strong>Retour (25 Août) :</strong> 14:30 BJV ➔ 15:50 SAW <br><span style="font-size: 0.75rem;">(AJet)</span></div>
+                            </div>
+                        </div>
+
+                        <div class="input-row">
+                            <label for="bodrum-nights">Durée du séjour à Bodrum (Nuits) :</label>
+                            <input type="number" id="bodrum-nights" value="7" min="1" max="30">
+                        </div>
+
+                        <h3 class="section-title" style="margin-top: 1.5rem;">Hébergement à Bodrum</h3>
+                        <div class="grid-2">
+                            <label class="dest-card-label">
+                                <input type="radio" name="bodrum-hotel" value="793" checked style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=300&fit=crop" alt="Ali Baba Hotel">
+                                    <div class="dest-card-content">
+                                        <h4>Ali Baba Hotel Gümbet</h4>
+                                        <div style="font-size: 0.8rem; color: #f39c12; margin-bottom: 0.2rem;">⭐ 8.0 Très bien</div>
+                                        <p style="font-size: 0.75rem;">📍 450m du centre (Gümbet)</p>
+                                        <div class="price">793 MAD / nuit</div>
+                                        <a href="https://www.google.com/search?q=Ali+Baba+Hotel+Gümbet+Bodrum+Booking" target="_blank" class="external-link" style="font-size:0.8rem; margin-top:0.5rem; display:inline-block;">Voir en ligne ↗</a>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="radio" name="bodrum-hotel" value="908" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500&h=300&fit=crop" alt="Hotel Baba">
+                                    <div class="dest-card-content">
+                                        <h4>Hotel Baba</h4>
+                                        <div style="font-size: 0.8rem; color: #f39c12; margin-bottom: 0.2rem;">⭐ 7.0 Bien</div>
+                                        <p style="font-size: 0.75rem;">📍 250m du centre (Gümbet)</p>
+                                        <div class="price">908 MAD / nuit</div>
+                                        <a href="https://www.google.com/search?q=Hotel+Baba+Gümbet+Bodrum+Booking" target="_blank" class="external-link" style="font-size:0.8rem; margin-top:0.5rem; display:inline-block;">Voir en ligne ↗</a>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="radio" name="bodrum-hotel" value="769" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=500&h=300&fit=crop" alt="Canna Garden">
+                                    <div class="dest-card-content">
+                                        <h4>Canna Garden Hotel - Adult Only</h4>
+                                        <div style="font-size: 0.8rem; color: #f39c12; margin-bottom: 0.2rem;">⭐ 8.9 Superbe</div>
+                                        <p style="font-size: 0.75rem;">📍 0.5km du centre (Gümbet)</p>
+                                        <div class="price">769 MAD / nuit</div>
+                                        <a href="https://www.google.com/search?q=Canna+Garden+Hotel+Bodrum+Booking" target="_blank" class="external-link" style="font-size:0.8rem; margin-top:0.5rem; display:inline-block;">Voir en ligne ↗</a>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="radio" name="bodrum-hotel" value="846" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500&h=300&fit=crop" alt="Siesta Beach">
+                                    <div class="dest-card-content">
+                                        <h4>Siesta Beach Apartment</h4>
+                                        <div style="font-size: 0.8rem; color: #f39c12; margin-bottom: 0.2rem;">⭐ 2.0 Médiocre</div>
+                                        <p style="font-size: 0.75rem;">📍 0.9km du centre (Gümbet)</p>
+                                        <div class="price">846 MAD / nuit</div>
+                                        <a href="https://www.google.com/search?q=Siesta+Beach+Apartment+Bodrum+Booking" target="_blank" class="external-link" style="font-size:0.8rem; margin-top:0.5rem; display:inline-block;">Voir en ligne ↗</a>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="radio" name="bodrum-hotel" value="649" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://picsum.photos/seed/bodrumpark/500/300" alt="Bodrum Park">
+                                    <div class="dest-card-content">
+                                        <h4>Bodrum Park Hotel</h4>
+                                        <div style="font-size: 0.8rem; color: #f39c12; margin-bottom: 0.2rem;">⭐ 6.7 Agréable</div>
+                                        <p style="font-size: 0.75rem;">📍 200m du centre (Gümbet)</p>
+                                        <div class="price">649 MAD / nuit</div>
+                                        <a href="https://www.google.com/search?q=Bodrum+Park+Hotel+Gümbet+Booking" target="_blank" class="external-link" style="font-size:0.8rem; margin-top:0.5rem; display:inline-block;">Voir en ligne ↗</a>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <h3 class="section-title" style="margin-top: 2rem;">Activités à Bodrum & Kos</h3>
+                        <div class="grid-2">
+                            <label class="dest-card-label">
+                                <input type="checkbox" name="bodrum-activity" value="265" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://picsum.photos/seed/maldives/500/300" alt="Maldives turques">
+                                    <div class="dest-card-content">
+                                        <h4>Excursion bateau (Île d'Orak)</h4>
+                                        <p class="price-tag">+ 265 MAD</p>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="checkbox" name="bodrum-activity" value="330" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=500&h=300&fit=crop" alt="Croisiere">
+                                    <div class="dest-card-content">
+                                        <h4>Croisière journée dans les îles</h4>
+                                        <p class="price-tag">+ 330 MAD</p>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="checkbox" name="bodrum-activity" value="520" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=500&h=300&fit=crop" alt="Diner danse">
+                                    <div class="dest-card-content">
+                                        <h4>Dîner et danse traditionnels</h4>
+                                        <p class="price-tag">+ 520 MAD</p>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="dest-card-label">
+                                <input type="checkbox" name="bodrum-activity" value="570" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="https://picsum.photos/seed/ferrykos/500/300" alt="Ferry Kos">
+                                    <div class="dest-card-content">
+                                        <h4>Ferry A/R Bodrum-Kos</h4>
+                                        <p class="price-tag">+ 570 MAD</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- ANTALYA TAB -->
+                    <div class="tab-content" id="antalya">
+                        <h3 class="section-title" style="margin-top: 0;">🛫 Vol Interne (Istanbul ↔ Antalya)</h3>
+                        <div class="card-container" style="padding: 1rem; margin-bottom: 1.5rem;">
+                            <div style="display: flex; justify-content: space-between; width: 100%; margin-bottom: 0.5rem;">
+                                <strong>Vol A/R Direct</strong>
+                                <span class="price-tag">1 057 MAD</span>
+                            </div>
+                            <div class="flight-details" style="font-size: 0.85rem; color: var(--text-muted); background: var(--gray-light); padding: 0.5rem; border-radius: 6px; line-height: 1.4;">
+                                <div><strong>Aller (18 Août) :</strong> 06:30 SAW ➔ 07:50 AYT <br><span style="font-size: 0.75rem;">(Pegasus)</span></div>
+                                <div style="margin-top: 0.3rem;"><strong>Retour (25 Août) :</strong> 14:10 AYT ➔ 15:35 SAW <br><span style="font-size: 0.75rem;">(AJet)</span></div>
+                            </div>
+                        </div>
+
+                        <div class="input-row">
+                            <label for="antalya-nights">Durée du séjour à Antalya (Nuits) :</label>
+                            <input type="number" id="antalya-nights" value="7" min="1" max="30">
+                        </div>
+
+                        <h3 class="section-title" style="margin-top: 1.5rem;">Hébergement à Antalya</h3>
+                        <div class="grid-2">
+                            <label class="dest-card-label">
+                                <input type="radio" name="antalya-hotel" value="2000" checked style="display:none;">
+                                <div class="dest-card">
+                                    <img src="images/antalya_luxury_hotel_1784581633968.png" alt="Luxury Resort">
+                                    <div class="dest-card-content">
+                                        <h4>Resort 5 Étoiles</h4>
+                                        <p class="price-tag">2 000 MAD / nuit</p>
+                                    </div>
+                                </div>
+                            </label>
+                            <label class="dest-card-label">
+                                <input type="radio" name="antalya-hotel" value="600" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="images/antalya_budget_hotel_1784581642131.png" alt="Boutique Hotel">
+                                    <div class="dest-card-content">
+                                        <h4>Hôtel Traditionnel</h4>
+                                        <p class="price-tag">600 MAD / nuit</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+
+                        <h3 class="section-title" style="margin-top: 2rem;">Activités</h3>
+                        <div class="grid-2">
+                            <label class="dest-card-label">
+                                <input type="checkbox" name="antalya-activity" value="400" style="display:none;">
+                                <div class="dest-card">
+                                    <img src="images/antalya_activity_1784581649810.png" alt="Ruins">
+                                    <div class="dest-card-content">
+                                        <h4>Excursion Ruines Antiques</h4>
+                                        <p class="price-tag">+ 400 MAD</p>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUMMARY CARD -->
+                <div class="summary-box">
+                    <h3>Budget Total (<span id="current-city-label">Bodrum</span>)</h3>
+                    <div class="summary-grid">
+                        <div>
+                            <div class="summary-line">
+                                <span>Vols (Intl + Interne)</span>
+                                <strong id="summary-flight">4 568 MAD</strong>
+                            </div>
+                            <div class="summary-line">
+                                <span>Istanbul (2 nuits)</span>
+                                <strong id="summary-istanbul">760 MAD</strong>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="summary-line">
+                                <span>Séjour <span id="current-city-name">Bodrum</span> (<span id="summary-nights">7</span> nuits)</span>
+                                <strong id="summary-hotel">17 500 MAD</strong>
+                            </div>
+                            <div class="summary-line">
+                                <span>Activités</span>
+                                <strong id="summary-activities">0 MAD</strong>
+                            </div>
+                            <div class="summary-line" style="margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px dashed rgba(255,255,255,0.3);">
+                                <span>Repas (Total)</span>
+                                <strong id="summary-food" style="color: #4ECDC4;">0 MAD</strong>
+                            </div>
+                        </div>
+                        <div class="summary-total">
+                            <span>Total Estimé</span>
+                            <span id="summary-total">22 966 MAD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
