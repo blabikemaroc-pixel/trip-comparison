@@ -34,7 +34,7 @@
                         </div>
                     </div>
 
-                    <div>
+                    <div id="istanbul-hotel-list">
                         <h3 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem;">Istanbul (2 Nuits)</h3>
                         <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">1 nuit à l'arrivée, 1 nuit au retour. Petit-déjeuner inclus.</p>
                         
@@ -102,7 +102,7 @@
                     <div style="margin-bottom: 1.5rem;">
                         <h3 class="section-title">Activités (Istanbul - 2 Jours)</h3>
                         <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">À faire lors de votre nuit d'arrivée et nuit de départ.</p>
-                        <div class="checkbox-group">
+                        <div class="checkbox-group" id="istanbul-activity-list">
                             <label class="checkbox-label">
                                 <input type="checkbox" name="istanbul-activity" value="110"> Croisière guidée au Bosphore (1 à 3h) <span class="price-tag">+110 MAD</span>
                             </label>
@@ -126,6 +126,27 @@
                             <option value="600" selected>Moyen (~600 MAD / jour pour 2)</option>
                             <option value="1000">Confort (~1000 MAD / jour pour 2)</option>
                         </select>
+                    </div>
+
+                    <!-- CUSTOM ITEM BLOCK -->
+                    <div style="background: white; padding: 1.5rem; border-radius: 12px; border: 2px dashed var(--primary-light); margin-bottom: 1.5rem;">
+                        <h3 class="section-title" style="font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--primary);">➕ Ajouter un élément</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem;">Vous avez trouvé un autre hôtel ou une autre activité ? Ajoutez-le ici !</p>
+                        
+                        <select id="custom-type" style="width: 100%; margin-bottom: 0.8rem; padding: 0.7rem; border-radius: 6px; border: 1px solid var(--gray-border); font-family: inherit;">
+                            <option value="istanbul-hotel">🏨 Hôtel (Istanbul)</option>
+                            <option value="istanbul-activity">🎟️ Activité (Istanbul)</option>
+                            <option value="bodrum-hotel">🏖️ Hôtel (Bodrum)</option>
+                            <option value="bodrum-activity">⛵ Activité (Bodrum)</option>
+                            <option value="antalya-hotel">🏛️ Hôtel (Antalya)</option>
+                            <option value="antalya-activity">🗿 Activité (Antalya)</option>
+                        </select>
+                        
+                        <input type="text" id="custom-name" placeholder="Nom (ex: Hôtel X)" style="width: 100%; margin-bottom: 0.8rem; padding: 0.7rem; border-radius: 6px; border: 1px solid var(--gray-border); font-family: inherit;">
+                        
+                        <input type="number" id="custom-price" placeholder="Prix (en MAD)" style="width: 100%; margin-bottom: 1rem; padding: 0.7rem; border-radius: 6px; border: 1px solid var(--gray-border); font-family: inherit;">
+                        
+                        <button id="btn-add-custom" style="width: 100%; padding: 0.8rem; background: var(--primary); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 1rem; transition: background 0.2s;">Ajouter au comparateur</button>
                     </div>
                 </div>
             </div>
@@ -158,7 +179,7 @@
                         </div>
 
                         <h3 class="section-title" style="margin-top: 1.5rem;">Hébergement à Bodrum</h3>
-                        <div class="grid-2">
+                        <div class="grid-2" id="bodrum-hotel-list">
                             <label class="dest-card-label">
                                 <input type="radio" name="bodrum-hotel" value="793" checked style="display:none;">
                                 <div class="dest-card">
@@ -231,7 +252,7 @@
                         </div>
 
                         <h3 class="section-title" style="margin-top: 2rem;">Activités à Bodrum & Kos</h3>
-                        <div class="grid-2">
+                        <div class="grid-2" id="bodrum-activity-list">
                             <label class="dest-card-label">
                                 <input type="checkbox" name="bodrum-activity" value="265" style="display:none;">
                                 <div class="dest-card">
@@ -298,7 +319,7 @@
                         </div>
 
                         <h3 class="section-title" style="margin-top: 1.5rem;">Hébergement à Antalya</h3>
-                        <div class="grid-2">
+                        <div class="grid-2" id="antalya-hotel-list">
                             <label class="dest-card-label">
                                 <input type="radio" name="antalya-hotel" value="2000" checked style="display:none;">
                                 <div class="dest-card">
@@ -322,7 +343,7 @@
                         </div>
 
                         <h3 class="section-title" style="margin-top: 2rem;">Activités</h3>
-                        <div class="grid-2">
+                        <div class="grid-2" id="antalya-activity-list">
                             <label class="dest-card-label">
                                 <input type="checkbox" name="antalya-activity" value="400" style="display:none;">
                                 <div class="dest-card">
