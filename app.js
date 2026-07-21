@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Calculations
         const flightPriceDomestic = domesticFlights[city];
-        const totalFlights = flightPriceIntl + flightPriceDomestic;
+        const totalFlights = (flightPriceIntl + flightPriceDomestic) * 2;
         const totalHotel = hotelPricePerNight * nights;
         const finalIstanbulTotal = totalIstanbul + istanbulActivitiesTotal;
         const grandTotal = totalFlights + finalIstanbulTotal + totalHotel + activitiesTotal + totalFood;
